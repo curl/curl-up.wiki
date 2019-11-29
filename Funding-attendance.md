@@ -27,7 +27,9 @@ project related activities.
 ## Who is eligible?
 
 1. Everyone on [the top-100 commit authors list](https://curl.haxx.se/gitstats/authors.html#author_toplist)
-2. Anyone who applies, explains why he/she wants to come and who has at least one pull-request merged or other contributtion done before April 1, 2020.
+2. Anyone who applies, explains why he/she wants to come and who has at least one pull-request merged or other contribution done before April 1, 2020.
+
+It should be noted that this offer is extended to attendees only. People who actually attend.
 
 ## How to apply
 
