@@ -20,7 +20,9 @@ We could also then start actually running (but ignoring the results of) flaky te
 
 With sponsor money coming in and getting spent, the primary arbiter of deciding this is Daniel. Maybe it would be better to get a team together so that we could discuss and decide on these matters with a few more brains and viewpoints involved?
 
-Who would be in the team? How would we decide who? What tasks should the core-team deal with?
+It might also feel safer for sponsors and contributors to know that we're not at the whims of a singular individual.
+
+Who would become members of such a team? How would we decide who? What tasks should the core-team deal with?
 
 (Daniel)
 
