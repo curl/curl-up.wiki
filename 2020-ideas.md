@@ -15,3 +15,17 @@ If we would gather all logs from all tests from merged code, we could start anal
 We could also then start actually running (but ignoring the results of) flaky tests, so also detect if previously detected and marked flaky tests become more stable or otherwise change "pattern".
 
 (Daniel)
+
+## Do we need a "core-team" (discussion)
+
+With sponsor money coming in and getting spent, the primary arbiter of deciding this is Daniel. Maybe it would be better to get a team together so that we could discuss and decide on these matters with a few more brains and viewpoints involved?
+
+Who would be in the team? How would we decide who? What tasks should the core-team deal with?
+
+(Daniel)
+
+## Sponsorships (discussion)
+
+We have several sponsors in several levels in the project and money is coming in. We're spending funds on the bug bounty, funding attendees to curl up and so on. What more can we do to keep sponsors happy (and attract new ones) and identify targets to spend funds on that improves and furthers the project?
+
+(Daniel)
