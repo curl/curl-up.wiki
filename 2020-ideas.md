@@ -31,3 +31,9 @@ Who would become members of such a team? How would we decide who? What tasks sho
 We have several sponsors in several levels in the project and money is coming in. We're spending funds on the bug bounty, funding attendees to curl up and so on. What more can we do to keep sponsors happy (and attract new ones) and identify targets to spend funds on that improves and furthers the project?
 
 (Daniel)
+
+## the Bug Bounty, a year in
+
+A report from the security-team on how the Bug Bounty has fared, what we've learned and anything else relevant around curl security.
+
+(maybe Daniel)
