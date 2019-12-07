@@ -49,9 +49,9 @@ of parallel libcurl and docker to load/retrieve data into a massive database.
 
 Last year we spent some time crafting a simple build system for producing a 
 single docker image for release on docker hub. While the usage of curl in 'docker land' 
-is somewhat confusing (and the future of docker itself 'cloudy') I will spend
-some time on design, process and build of the current docker image and outline
-possible 'next steps'. 
+is somewhat confusing (and the future of docker itself 'cloudy') there seems to 
+be some uptake which I will report on. I will also spend some time on design, process 
+and build of the current docker image and outline possible 'next steps'. 
 
 (Jim Fuller)
 
