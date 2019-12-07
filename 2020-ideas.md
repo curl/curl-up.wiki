@@ -55,6 +55,10 @@ and build of the current docker image and outline possible 'next steps'.
 
 (Jim Fuller)
 
+## HTTP/3 status
 
+Where's the protocol, clients, servers and everything right now?
 
+Where's curl, the implementation, the docs, the tests and everything right now?
 
+(Daniel)
