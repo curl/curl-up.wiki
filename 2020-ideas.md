@@ -36,4 +36,24 @@ We have several sponsors in several levels in the project and money is coming in
 
 A report from the security-team on how the Bug Bounty has fared, what we've learned and anything else relevant around curl security.
 
-(maybe Daniel)
+(Jim Fuller)
+
+## rapidio - high performance data loading with libcurl
+
+Real world demonstration of large scale data loading using the magic
+of parallel libcurl and docker to load/retrieve data into a massive database.
+
+(Jim Fuller)
+
+## Curl docker official images - the first 500+k pulls ... where to go from here ?
+
+Last year we spent some time crafting a simple build system for producing a 
+single docker image for release on docker hub. While the usage of curl in 'docker land' 
+is somewhat confusing (and the future of docker itself 'cloudy') I will spend
+some time on design, process and build of the current docker image and outline
+possible 'next steps'. 
+
+
+
+
+
