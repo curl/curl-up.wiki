@@ -36,7 +36,7 @@ We have several sponsors in several levels in the project and money is coming in
 
 A report from the security-team on how the Bug Bounty has fared, what we've learned and anything else relevant around curl security.
 
-(Jim Fuller)
+(maybe Daniel)
 
 ## rapidio - high performance data loading with libcurl
 
@@ -53,6 +53,7 @@ is somewhat confusing (and the future of docker itself 'cloudy') I will spend
 some time on design, process and build of the current docker image and outline
 possible 'next steps'. 
 
+(Jim Fuller)
 
 
 
