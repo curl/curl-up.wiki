@@ -62,3 +62,9 @@ Where's the protocol, clients, servers and everything right now?
 Where's curl, the implementation, the docs, the tests and everything right now?
 
 (Daniel)
+
+## curl CI
+
+Where we are. The good and the bad. What's to fix and where do we want go next?
+
+(maybe Daniel)
