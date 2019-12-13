@@ -57,14 +57,14 @@ and build of the current docker image and outline possible 'next steps'.
 
 ## HTTP/3 status
 
-Where's the protocol, clients, servers and everything right now?
+Where's the protocol, other clients, servers and everything right now? What happens next?
 
-Where's curl, the implementation, the docs, the tests and everything right now?
+Where's curl, the implementation, the docs, the tests and everything right now? What's next?
 
 (Daniel)
 
 ## curl CI
 
-Where we are. The good and the bad. What's to fix and where do we want go next?
+Where we are. The good and the bad. What's to fix and where do we want to go next?
 
 (maybe Daniel)
