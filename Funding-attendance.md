@@ -1,10 +1,4 @@
-# [DRAFT]
-
-This is a document in progress. 
-
-----
-
-The curl project will (partly) reimburse travel expenses for developers who attend curl up 2020 with the explicit ambition to lower the bar and enable more developers and contributors to attend this event.
+The curl project will reimburse travel expenses for developers who attend curl up 2020 with the explicit ambition to lower the bar and enable more developers and contributors to attend this event.
 
 ## Amounts
 
@@ -33,23 +27,23 @@ It should be noted that this offer is extended to attendees only. People who act
 
 ## How to apply
 
-You can check ahead of time if you're eligible for this funding.
+Apply for funding:
 
-** To Be Decided How It Should Work **
+1. Fill in the form (not available yet)
+2. Await feedback from Daniel or other curl core team member
+
+If you are denied, then you don't qualify according to the rules mentioned above. Adjust and try again?
 
 ## Additional conditions
 
-We reserve ourselves the right to decide who can and cannot get reimbursed
-under this program and there's no way to appeal our decisions.
+We reserve ourselves the right to decide who can and cannot get reimbursed under this program and there's no way to appeal our decisions.
 
 In the case this sponsored program gets unexpectedly popular, we reserve
 ourselves the right to lower the maximum reimburse amounts.
 
 ## Receipts, taxes and other paper work
 
-Reimbursements will be done from [Open
-Collective](https://opencollective.com/curl) and any additional reporting,
+Reimbursements will be done from [Open Collective](https://opencollective.com/curl) and any additional reporting,
 paper work, taxes or similar is left for each individual recipient to handle.
 
-You *must* be able to present receipts or other necessary paper work in order
-to claim expenses.
+You *must* be able to present receipts or other necessary paper work in order to claim expenses.
