@@ -29,10 +29,10 @@ It should be noted that this offer is extended to attendees only. People who act
 
 Apply for funding:
 
-1. Fill in the form (not available yet)
+1. Fill in the form (it will be made available at a later point)
 2. Await feedback from Daniel or other curl core team member
 
-If you are denied, then you don't qualify according to the rules mentioned above. Adjust and try again?
+If you are denied, then you don't qualify according to the rules mentioned above.
 
 ## Additional conditions
 
