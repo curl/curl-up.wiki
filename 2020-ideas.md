@@ -74,7 +74,7 @@ Where we are. The good and the bad. What's to fix and where do we want to go nex
 (Jeroen) Some successes and challenges of writing bindings for the R programming language. 
 
 Topics could include:
-  - The curl R packages: A Modern and Flexible Web Client for R.
+  - The curl R packages: [A Modern and Flexible Web Client for R](https://cran.r-project.org/web/packages/curl/vignettes/intro.html).
   - How to safely let users set CURLOPT_ handle options at runtime. 
   - Challenges of writing portable bindings that work on all libcurl versions/configurations on common systems.
   - Problems with the transition to HTTP/2 
