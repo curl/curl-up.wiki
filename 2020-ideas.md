@@ -68,3 +68,14 @@ Where's curl, the implementation, the docs, the tests and everything right now? 
 Where we are. The good and the bad. What's to fix and where do we want to go next?
 
 (maybe Daniel)
+
+## 5 year of writing curl bindings for R
+
+(Jeroen) Some successes and challenges of writing bindings for the R programming language. 
+
+Topics could include:
+  - The curl R packages: A Modern and Flexible Web Client for R.
+  - How to safely let users set CURLOPT_ handle options at runtime. 
+  - Challenges of writing portable bindings that work on all libcurl versions/configurations on common systems.
+  - Problems with the transition to HTTP/2 
+  - Discussion: should the curl project advise distribution maintainers (Debian, Fedora) which version to ship for LTS releases and which patches to backport.
