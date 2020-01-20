@@ -76,6 +76,6 @@ Where we are. The good and the bad. What's to fix and where do we want to go nex
 Topics could include:
   - The curl R packages: [A Modern and Flexible Web Client for R](https://cran.r-project.org/web/packages/curl/vignettes/intro.html).
   - How to safely let users set CURLOPT_ handle options at runtime. 
-  - Challenges of writing portable bindings that work on all libcurl versions/configurations on common systems.
+  - Challenges of writing portable bindings that work on all common libcurl versions/configurations/systems.
   - Problems with the transition to HTTP/2 
-  - Discussion: should the curl project advise distribution maintainers (Debian, Fedora) which version to ship for LTS releases and which patches to backport.
+  - Discussion: should the curl project advise distribution maintainers (Debian, Fedora, Apple) which version to ship for LTS releases and which patches to backport.
