@@ -79,3 +79,12 @@ Topics could include:
   - Challenges of writing portable bindings that work on all common libcurl versions/configurations/systems.
   - Problems with the transition to HTTP/2 
   - Discussion: should the curl project advise distribution maintainers (Debian, Fedora, Apple) which version to ship for LTS releases and which patches to backport.
+
+## Doctor OCSP or: How I learned to stop worrying and love libcurl
+
+(Stefan Eissing)
+
+Topics - if I make it to the workshop - could include:
+  - How Apache httpd nowadays uses multi-curl
+  - What OCSP server side stapling in TLS really is
+  - How https: on the internet almost melted while making it work (maybe a bit exaggerated, maybe not!)
