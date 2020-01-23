@@ -80,7 +80,7 @@ Topics could include:
   - Problems with the transition to HTTP/2 
   - Discussion: should the curl project advise distribution maintainers (Debian, Fedora, Apple) which version to ship for LTS releases and which patches to backport.
 
-## Doctor OCSP or: How I learned to stop worrying and love libcurl
+## Doctor Strange OCSP or: How I learned to stop worrying and love libcurl
 
 (Stefan Eissing)
 
