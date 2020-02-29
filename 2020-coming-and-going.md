@@ -4,6 +4,6 @@ To coordinate traveling and what not
 
 Friday 09:00 Berlin-Schönefeld (Daniel Stenberg)
 
-## Deparature
+## Departure
 
 Monday 09:40 Berlin-Schönefeld (Daniel Stenberg)
