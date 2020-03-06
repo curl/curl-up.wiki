@@ -88,3 +88,10 @@ Topics - if I make it to the workshop - could include:
   - How Apache httpd nowadays uses multi-curl
   - What OCSP server side stapling in TLS really is
   - How https: on the internet almost melted while making it work (maybe a bit exaggerated, maybe not!)
+
+## --help me if you can
+
+Taming the jungle that is curl --help. How do you help people find what they
+need out of 230 command-line options?
+
+(Dan Fandrich)
