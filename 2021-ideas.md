@@ -18,7 +18,7 @@ The idea of using privilege revocation syscalls like seccomp, pledge or unveil i
 
 Present a short series of opinionated benchmarks characterising high performance of libcurl at its theoretical/system limits. 
 
-## Power analysis of libcurl
+## Power consumption of libcurl
 
 [Jim Fuller]
 
