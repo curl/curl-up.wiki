@@ -12,6 +12,21 @@ The regular run-through of the project. Where we are, how did we do last year an
 
 The idea of using privilege revocation syscalls like seccomp, pledge or unveil in order to make curl more secure has been brewing in my mind for a few months now. This is a good opportunity to share my plans and researches with others.
 
+## Characterising the performance of libcurl
+
+[Jim Fuller]
+
+Present a short series of opinionated benchmarks characterising high performance of libcurl at its theoretical/system limits. 
+
+## Power analysis of libcurl
+
+[Jim Fuller]
+
+How to answer the question 'how much electricity does a single curl invoke use' ? 
+
+Sent me down a deep and never ending 'rabbit hole'. Chuckle at our protagonist struggle to answer what seems like a simple question
+but turns out to be far (far) more complicated than one can imagine.
+
 ## commercial curl support
 
 (Daniel Stenberg)
