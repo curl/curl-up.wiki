@@ -35,12 +35,13 @@ Daniel offers curl support for paying customers and this is how it works and it 
 
 ## curl security
 
-How do we do? A look at the measures we've done over the last few years to combat future vulnerabilities. What more can and should we do next to make sure curl is a **safe** library choice for the world.
-
 (Daniel Stenberg)
+
+How do we do? A look at the measures we've done over the last few years to combat future vulnerabilities. What more can and should we do next to make sure curl is a **safe** library choice for the world.
 
 ## libcurl internals
 
+(Daniel Stenberg)
+
 A deep-dive into some of the more important internal structures and concepts of libcurl - for libcurl developers and people interested in learning engine details to get a better understanding where and how to poke for pending features and improvements.
 
-(Daniel Stenberg)
