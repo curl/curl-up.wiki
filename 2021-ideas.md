@@ -32,3 +32,9 @@ but turns out to be far (far) more complicated than one can imagine.
 (Daniel Stenberg)
 
 Daniel offers curl support for paying customers and this is how it works and it it affects and doesn't affect the curl project
+
+## curl security
+
+How do we do? What measures we've done over the last few years to combat future vulnerabilities? What more can and should we do next to make sure curl is a **safe** library choice for the world.
+
+(Daniel Stenberg)
