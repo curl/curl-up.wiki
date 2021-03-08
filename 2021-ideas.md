@@ -4,7 +4,7 @@
 
 (Daniel Stenberg)
 
-The regular run-through of the project. Where we are, how did we do last year and we are we going next.
+The traditional run-through of the project. Where we are, how did we do last year and we are we going next.
 
 ## Securing curl through privilege revocation
 
