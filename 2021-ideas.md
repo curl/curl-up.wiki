@@ -45,3 +45,8 @@ How do we do? A look at the measures we've done over the last few years to comba
 
 A deep-dive into some of the more important internal structures and concepts of libcurl - for libcurl developers and people interested in learning engine details to get a better understanding where and how to poke for pending features and improvements.
 
+## interfacing rust code
+
+When you think about having your C code interface a Rust component, what are the things to watch out for? What if you have to write the C binding yourself? How about language and ABI stability?
+
+(Stefan Eissing)
