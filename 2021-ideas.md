@@ -12,6 +12,12 @@ The traditional run-through of the project. Where we are, how did we do last yea
 
 The idea of using privilege revocation syscalls like seccomp, pledge or unveil in order to make curl more secure has been brewing in my mind for a few months now. This is a good opportunity to share my plans and researches with others.
 
+## Curl performance
+
+(Jim Fuller)
+
+An analysis of curl end to end performance ... but I got distracted. Presentation of techniques/tools for profiling application performance.
+
 ## commercial curl support
 
 (Daniel Stenberg)
