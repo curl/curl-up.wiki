@@ -2,7 +2,7 @@ All things related to the curl up conference series
 
 | year  | info  | archive  |
 |-------|-------|----------|
-| 2021 | [online](https://github.com/curl/curl-up/wiki/2021) | - 
+| 2021 | [online](https://github.com/curl/curl-up/wiki/2021) | [presentation and discussion](https://daniel.haxx.se/blog/2021/05/09/curl-up-2021/) 
 | 2020   | [~~Berlin, Germany~~ online](https://github.com/curl/curl-up/wiki/2020) | [presentations](https://curl.haxx.se/docs/videos/) |
 | 2019  | [Prague, Czech Republic](https://github.com/curl/curl-up/wiki/2019)  | [presentations](https://curl.haxx.se/docs/videos/)    |
 | 2018  | [Stockholm, Sweden ](https://github.com/curl/curl-up/wiki/2018)      | [presentations](https://curl.haxx.se/video/curlup-2018/)         |
