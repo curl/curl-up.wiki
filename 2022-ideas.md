@@ -16,3 +16,5 @@ By Daniel. Hyper, HTTP/3, headers API and something about pending planned deprec
 By Daniel Gustafsson (travel pending). A summary of what is being worked with regards to cookies in curl, browsers and draft standards.
 
 ## YOUR IDEAS HERE:
+
+Various ideas by LS:  Multi Master curl; Using curl with your personal AI; Post Quantum Curl; embedded curl; Love, Sex, Privacy, and curl; curl in automotive; GOPHER rules; Using curl in banking applications; S/MIME with curl; why we love NTLM; Why support 7 TLS libraries in curl; How to control security protocol versions and cipher suites in curl.  Some of these ideas may be better suited for the party after the event.  
