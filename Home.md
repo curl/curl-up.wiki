@@ -9,4 +9,4 @@ All things related to the curl up conference series
 | 2018  | [Stockholm, Sweden ](https://github.com/curl/curl-up/wiki/2018)      | [presentations](https://curl.haxx.se/video/curlup-2018/)         |
 | 2017  | [Nuremberg, Germany](https://github.com/curl/curl-up/wiki/2017)      | [presentations](https://curl.haxx.se/video/curlup-2017/)    |
 
-To receive announcements on meetings please subscribe to [curl-meet](https://cool.haxx.se/mailman/listinfo/curl-meet).
+To receive announcements on meetings please subscribe to [curl-meet](https://lists.haxx.se/listinfo/curl-meet).
