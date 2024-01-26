@@ -1,6 +1,6 @@
-# Updated for 2022
+# Updated for 2024
 
-The curl project will reimburse travel expenses for curl developers who attend curl up 2022 with the explicit ambition to lower the bar and enable more developers and contributors to attend this event.
+The curl project will reimburse travel expenses for curl developers who attend curl up 2024 with the explicit ambition to lower the bar and enable more developers and contributors to attend this event.
 
 ## Amounts
 
@@ -17,16 +17,16 @@ project related activities.
 ## Who is eligible for funding?
 
 1. Everyone on [the top-100 commit authors list](https://curl.se/gitstats/authors.html#author_toplist)
-2. Anyone who applies, explains why he/she wants to come and who has at least one pull-request merged or other contribution done before April 1, 2022.
+2. Anyone who applies, explains why he/she wants to come and who has at least one pull-request merged or other contribution done before April 1, 2024.
 
-It should be noted that this offer is extended to attendees only. People who actually attend curl up 2022 in person.
+It should be noted that this offer is extended to attendees only. People who actually attend curl up 2024 in person.
 
 ## How to apply
 
 Apply for funding:
 
-1. Fill in the form (it will be made available after getting in contact)
-2. Await feedback from Daniel or other curl core team member
+1. Email Daniel and express your desire you have expenses covered
+2. Await feedback from Daniel or another curl core team member
 
 If you are denied, then you don't qualify according to the rules mentioned above.
 
