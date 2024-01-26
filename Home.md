@@ -2,6 +2,8 @@ All things related to the curl up conference series
 
 | year  | info  | archive  |
 |-------|-------|----------|
+| 2024 |
+| 2023 | cancelled |
 | 2022 | [online](https://github.com/curl/curl-up/wiki/2022) | -
 | 2021 | [online](https://github.com/curl/curl-up/wiki/2021) | [presentation and discussion](https://daniel.haxx.se/blog/2021/05/09/curl-up-2021/) 
 | 2020   | [~~Berlin, Germany~~ online](https://github.com/curl/curl-up/wiki/2020) | [presentations](https://curl.haxx.se/docs/videos/) |
