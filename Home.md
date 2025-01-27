@@ -2,6 +2,7 @@ All things related to the curl up conference series
 
 | year  | info  | archive  |
 |-------|-------|----------|
+| 2025 | [Prague, Czechia](https://github.com/curl/curl-up/wiki/2025) | |
 | 2024 | [Stockholm, Sweden](https://github.com/curl/curl-up/wiki/2024) | |
 | 2023 | cancelled | |
 | 2022 | [online](https://github.com/curl/curl-up/wiki/2022) | -
