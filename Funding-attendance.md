@@ -17,7 +17,7 @@ project related activities.
 ## Who is eligible for funding?
 
 1. Everyone on [the top-100 commit authors list](https://curl.se/gitstats/authors.html#author_toplist)
-2. Anyone who applies, explains why he/she wants to come and who has at least one pull-request merged or other contribution done before April 1, 2025.
+2. Anyone who applies, explains why they want to come and who has at least one pull-request merged or other contribution done before April 1, 2025.
 
 It should be noted that this offer is extended to attendees only. People who actually attend curl up 2025 in person.
 
